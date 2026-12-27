@@ -1,0 +1,56 @@
+All 12 independent SQLite checks passed.
+
+Q1
+ delivered
+    316981
+
+Q2
+     city     net_gmv
+Bengaluru 32123771.74
+   Mumbai 29164027.49
+ Gurugram 17017372.66
+Hyderabad 16815852.52
+
+Q3
+ night_share_pct
+       16.890391
+
+Q4
+hour_band        aov
+      Day 575.300771
+    Night 475.075972
+
+Q5
+hour_band  on_time_pct
+      Day    66.584016
+    Night    80.312170
+
+Q6
+hour_band  margin_per_order
+      Day         97.174278
+    Night        -21.521775
+
+Q7
+     city  margin_per_order
+Hyderabad        -52.143089
+
+Q8
+ repeat_rate
+   85.715879
+
+Q9
+hour_band  refund_pct
+      Day    1.810398
+    Night    2.718752
+
+Q10
+ duplicates
+       3702
+
+Q11
+ utc_rows
+   102224
+
+Q12
+    free  control  lift_pct
+0.746706 0.650129 14.854998

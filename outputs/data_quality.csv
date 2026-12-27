@@ -1,0 +1,11 @@
+issue,before,affected,after,fix
+Raw input,340249,0,340249,"All raw rows, including refunds"
+City aliases / whitespace,340249,102359,340249,Map spelling variants to four canonical cities; cross-check stores
+UTC timestamps,340249,102224,340249,Convert only legacy_pos UTC +05:30; app is already IST
+UTC hour-band switches,340249,17710,340249,Diagnostic: date/hour classification changes after timezone correction
+Duplicate IDs,340249,3702,336547,Canonical ID deduplication; 1133 exact raw duplicates; zero canonical conflicts
+Test rows,336547,900,335647,Exclude test orders after deduplication
+Cancelled orders,335647,8661,326986,Exclude from delivered denominator
+Refund rows,326986,10005,316981,Link -R suffix to parent; 0 unmatched refund rows excluded
+Delivered duration missing,316981,0,316981,No imputation needed; blanks on non-delivered rows are expected
+Promo code blanks,340249,280899,340249,Not a quality failure: means no recorded promotion

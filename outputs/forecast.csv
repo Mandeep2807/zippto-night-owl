@@ -1,0 +1,5 @@
+week,week_start,forecast,low,high,model
+17,2026-11-23,3512,3203,3821,damped_trend
+18,2026-11-30,3489,3052,3926,damped_trend
+19,2026-12-07,3468,2933,4003,damped_trend
+20,2026-12-14,3448,2830,4066,damped_trend

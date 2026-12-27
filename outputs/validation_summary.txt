@@ -1,0 +1,9 @@
+Validation status
+=================
+PASS: run.py completed from original data; all artifacts rebuilt.
+PASS: 12 independent SQLite calculations against materialized facts/raw IDs.
+PASS: 6 Python unittest checks (counts, ledger, refund, hour boundary, store cost, experiment denominator).
+PASS: dashboard JS syntax and logic harness (render, filters, exact repeat, scenario, grounded query router).
+PASS: 8-page report and 1-page CFO memo rendered as PDFs; pages visually checked, final answer pages re-rendered after divider spacing fix.
+LIMITATION: Full browser rendering could not be tested in this environment because the installed Chromium launcher lacked its binary. Streamlit is not installed locally; deployment must be verified by the entrant. Offline HTML dashboard requires no dependencies.
+LIMITATION: No official answer key is provided; the 12 answers are independently checked against source data, not the evaluator's private answer key.
